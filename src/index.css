@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fffef2;
+  --ink: #1a1a1a;
+  --accent: #ff477e;
+  --secondary: #4d96ff;
+  --surface: #ffffff;
+  --ink-faint: rgba(26, 26, 26, 0.6);
+  --success: #2b7a0b;
+  --warning: #ffb703;
+}
+
+html, body {
+  background-color: var(--bg);
+  background-image: radial-gradient(#1a1a1a 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-gaegu {
+  font-family: 'Gaegu', cursive, sans-serif;
+}
+
+.font-mono-retro {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Retro Brutalist Container Frame */
+.neo-frame {
+  border: 3px solid var(--ink);
+  background: var(--bg);
+  box-shadow: 10px 10px 0 var(--ink);
+}
+
+@media (min-width: 768px) {
+  .neo-frame {
+    box-shadow: 12px 12px 0 var(--ink);
+  }
+}
+
+/* Retro Brutalist Buttons */
+.neo-btn {
+  background: var(--ink);
+  color: #ffffff;
+  padding: 10px 20px;
+  font-weight: 800;
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--secondary);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.05em;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.neo-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--secondary);
+}
+
+.neo-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--secondary);
+}
+
+.neo-btn-accent {
+  background: var(--accent);
+  box-shadow: 4px 4px 0 var(--ink);
+  color: #ffffff;
+}
+
+.neo-btn-accent:hover {
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.neo-btn-secondary {
+  background: var(--secondary);
+  box-shadow: 4px 4px 0 var(--ink);
+  color: #ffffff;
+}
+
+.neo-btn-secondary:hover {
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.neo-btn-white {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.neo-btn-white:hover {
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+/* Retro Brutalist Cards */
+.neo-card {
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  padding: 20px;
+  position: relative;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.neo-card-interactive:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+
+.neo-card-pink-shadow {
+  box-shadow: 6px 6px 0 var(--accent);
+}
+
+.neo-card-blue-shadow {
+  box-shadow: 6px 6px 0 var(--secondary);
+}
+
+/* Tag chip */
+.neo-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 3px 8px;
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  border: 1px solid var(--ink);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  z-index: 10;
+}
+
+/* Search Box */
+.neo-search {
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  padding: 10px 18px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--ink);
+  outline: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.neo-search:focus {
+  box-shadow: 6px 6px 0 var(--secondary);
+}
+
+/* Sidebar Nav Item */
+.neo-nav-item {
+  font-family: 'Gaegu', cursive, sans-serif;
+  font-size: 1.4rem;
+  padding: 8px 14px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+}
+
+.neo-nav-item:hover {
+  background: rgba(77, 150, 255, 0.15);
+  border-color: var(--ink);
+}
+
+.neo-nav-item.active {
+  border-color: var(--ink);
+  background: var(--secondary);
+  color: #ffffff;
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: translate(-2px, -2px);
+}
+
+/* Table styles */
+.neo-table {
+  width: 100%;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+}
+
+.neo-table td {
+  padding: 8px 4px;
+  border-bottom: 1px dashed #cccccc;
+}
+
+/* Meta typography */
+.meta-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(26, 26, 26, 0.7);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffef2;
+  border-left: 2px solid #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff477e;
+}
